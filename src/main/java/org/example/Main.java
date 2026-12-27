@@ -1,4 +1,4 @@
-﻿package org.example;
+package org.example;
 
 public final class Main {
     private Main() {}
